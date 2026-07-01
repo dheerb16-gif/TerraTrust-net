@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large / not for git — track via a data pipeline or README instructions instead)
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.TIF
+
+# Model artifacts
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+runs/
+logs/
+wandb/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env
+.env
+*.env
+bah_env/
